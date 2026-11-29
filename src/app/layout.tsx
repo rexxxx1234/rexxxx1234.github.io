@@ -26,8 +26,8 @@ export default function RootLayout({
       <body className="antialiased">
         <main className="">{children}</main>
         <footer className="border-t border-neutral-200 dark:border-neutral-800 bg-[#FFFCF8]">
-          <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 px-6 py-12 md:flex-row md:justify-between">
-            <div className="mb-4 text-sm text-neutral-600 dark:text-neutral-400">
+          <div className="mx-auto grid max-w-screen-lg justify-items-center gap-3 px-8 py-6 text-center md:grid-cols-[1fr_auto_1fr] md:items-center">
+            <div className="text-sm text-neutral-600 md:justify-self-start md:text-left">
               <p>
                 © {new Date().getFullYear()} {aboutMe.name}.
               </p>
@@ -37,8 +37,8 @@ export default function RootLayout({
                 </p>
               )}
             </div>
-            <div className="mb-4">
-              <p className="text-sm text-neutral-500 dark:text-neutral-500 justify">
+            <div className="md:col-start-3 md:row-start-1 md:justify-self-end">
+              <p className="text-sm text-neutral-500">
                 Built with{" "}
                 <a
                   href="https://github.com/tovacinni/research-website-template"
@@ -48,6 +48,20 @@ export default function RootLayout({
                 </a>
               </p>
             </div>
+            <a
+              href="https://mapmyvisitors.com/web/1c9p7"
+              className="block max-w-full rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 md:col-start-2 md:row-start-1"
+            >
+              {/* The browser requests the map directly so each visit can be counted. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://mapmyvisitors.com/map.png?d=UTEX4-nk3kNIF_5DFe7mfDGAR_YxmqweiTdn0K0crts&cl=b5bcb8&co=fffcf8&ct=515953&w=180"
+                alt="Visitor map and pageviews. View detailed visitor statistics."
+                width={180}
+                height={112}
+                className="block h-auto max-w-full"
+              />
+            </a>
           </div>
         </footer>
       </body>
