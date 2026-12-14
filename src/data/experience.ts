@@ -20,7 +20,7 @@ export const experienceData: Experience[] = [
     title: "AI Scientist Intern",
     company: "Xaira Therapeutics",
     description:
-      "Worked on agentic AI for protein design and target identification, and on foundation models for scRNA-seq and Perturb-seq data.",
+      "Agentic AI for protein design and target identification, Foundation models for scRNA-seq and Perturb-seq data",
     companyUrl: "https://www.xaira.com/",
   },
   {
