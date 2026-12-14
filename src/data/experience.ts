@@ -10,6 +10,12 @@ export interface Experience {
 
 export const experienceData: Experience[] = [
   {
+    date: "Dec. 2026 - Present",
+    title: "AI Scientist",
+    company: "Xaira Therapeutics",
+    companyUrl: "https://www.xaira.com/",
+  },
+  {
     date: "Sept. 2025 - Sept. 2026",
     title: "AI Scientist Intern",
     company: "Xaira Therapeutics",
