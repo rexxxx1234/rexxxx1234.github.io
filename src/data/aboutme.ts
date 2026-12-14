@@ -32,6 +32,8 @@ export const aboutMe: AboutMe = {
   <p>Update Setember 2025: I recently joined <a href="https://www.xaira.com/">Xaira Therapeutics</a> as a AI Scientist intern! </p>
   <br/>
   <p>Update August 2026: I successfully defended my PhD at the <a href="https://www.utoronto.ca/">University of Toronto</a>!</p>
+  <br/>
+  <p>Update December 2026: I joined <a href="https://www.xaira.com/">Xaira Therapeutics</a> as an AI Scientist!</p>
   `.trim(),
   email: "rexmashi00@gmail.com",
   imageUrl: headshotImage.src,
